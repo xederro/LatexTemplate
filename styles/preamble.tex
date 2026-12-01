@@ -1,0 +1,21 @@
+% !TeX root = ../doc.tex
+% Kolejność jest istotna: język/fonty -> pakiety -> formatowanie -> odsyłacze.
+\input{config/language}
+\input{config/fonts}
+\usepackage{color}
+\usepackage{calc}
+\usepackage{graphicx}
+\usepackage{tabularx}
+\usepackage{subcaption}
+\usepackage{enumitem}
+\usepackage{etoolbox}
+\ifIncludeCode\input{styles/listings}\fi
+\input{config/layout}
+\input{styles/headings}
+\input{styles/floats}
+\input{styles/lists}
+\input{config/bibliography}
+\input{styles/commands}
+\input{styles/titlepage}
+\input{styles/page-style}
+\input{config/links}

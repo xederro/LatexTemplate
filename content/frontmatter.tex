@@ -1,0 +1,19 @@
+% !TeX root = ../doc.tex
+% Kolejność części wstępnych; ich widoczność ustala config/document.tex.
+\ifArticle\else\frontmatter\fi
+\pdfbookmark[0]{\iflanguage{polish}{Tytuł}{Title}}{document-title}
+\documenttitle
+\pagestyle{scientific}
+\ifIncludeAbstracts\input{content/frontmatter/abstracts}\fi
+\ifIncludeContents
+  \cleardoublepage
+  \pdfbookmark[0]{\contentsname}{contents}
+  \tableofcontents*
+\fi
+\ifIncludeFigures\cleardoublepage\listoffigures\fi
+\ifIncludeTables\cleardoublepage\listoftables\fi
+\ifIncludeCode
+  \ifIncludeListings\cleardoublepage\lstlistoflistings\fi
+\fi
+\ifIncludeAcronyms\input{content/frontmatter/acronyms}\fi
+\ifArticle\else\mainmatter\fi

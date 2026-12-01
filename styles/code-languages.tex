@@ -1,0 +1,40 @@
+% !TeX root = ../doc.tex
+% Style zachowują nazwy z pierwotnego szablonu.
+\definecolor{lightgray}{rgb}{.9,.9,.9}
+\definecolor{codegreen}{rgb}{.25,.5,.35}
+\definecolor{codepurple}{rgb}{.5,0,.35}
+\definecolor{codered}{rgb}{.6,0,0}
+\lstdefinestyle{sourcecode}{
+  basicstyle=\footnotesize\ttfamily,
+  keywordstyle=\color{codepurple}\bfseries,
+  commentstyle=\color{codegreen},
+  stringstyle=\color{codered},
+  backgroundcolor=\color{lightgray}
+}
+\lstdefinelanguage{JavaScript}{
+  keywords={typeof,new,true,false,catch,function,return,null,switch,var,
+    if,in,while,do,else,case,break,class,export,throw,import,this,const,let},
+  sensitive=true,
+  morecomment=[l]{//},morecomment=[s]{/*}{*/},
+  morestring=[b]',morestring=[b]"
+}
+\lstdefinestyle{JavaScriptStyle}{style=sourcecode,language=JavaScript,tabsize=2}
+\lstdefinestyle{JavaStyle}{style=sourcecode,language=Java}
+\lstdefinelanguage{json}{
+  keywords={false,true,null},
+  sensitive=true,
+  morestring=[b]"
+}
+\lstdefinestyle{json-style}{style=sourcecode,language=json,tabsize=2}
+\lstdefinelanguage{bash}{
+  keywords={if,then,else,elif,fi,for,while,do,done,in,case,esac,function,
+    select,until,break,continue,return,exec,exit,export,unset},
+  sensitive=true,morecomment=[l]{\#},morestring=[b]',morestring=[b]"
+}
+\lstdefinestyle{bashstyle}{style=sourcecode,language=bash,tabsize=2}
+\lstdefinelanguage{bazel}{
+  keywords={load,rule,native,package,workspace,exports,aliases,True,False,
+    None,def,return,if,else,elif,for,in,not,and,or,break,continue},
+  sensitive=true,morecomment=[l]{\#},morestring=[b]',morestring=[b]"
+}
+\lstdefinestyle{bazelstyle}{style=sourcecode,language=bazel,tabsize=2}

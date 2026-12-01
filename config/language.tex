@@ -1,0 +1,16 @@
+% !TeX root = ../doc.tex
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english,polish]{babel}
+\AtBeginDocument{\selectlanguage{\DocumentLanguage}}
+\addto\captionspolish{%
+  \renewcommand{\figurename}{Rys.}%
+  \renewcommand{\tablename}{Tab.}%
+  \renewcommand{\bibname}{Literatura}%
+}
+\ifIncludeCode
+  \AtBeginDocument{%
+    \addto\captionspolish{\renewcommand{\lstlistingname}{Listing}%
+      \renewcommand{\lstlistlistingname}{Spis listingów}}%
+  }
+\fi

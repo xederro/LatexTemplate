@@ -1,0 +1,34 @@
+% !TeX root = ../doc.tex
+% Uniwersalna strona tytułowa. Nie odtwarza okienka okładki konkretnej uczelni.
+\makeatletter
+\newcommand{\documenttitle}{%
+  \ifArticle
+    \maketitle
+  \else
+    \begin{titlingpage}
+      \centering
+      {\Large\Institution\par}
+      \ifdefempty{\Department}{}{\medskip{\large\Department\par}}
+      \ifThesis
+        \vspace{1cm}
+        \iflanguage{polish}{Kierunek}{Field of study}: \FieldOfStudy\par
+        \ifdefempty{\Specialization}{}{%
+          \iflanguage{polish}{Specjalność}{Specialization}: \Specialization\par}
+      \fi
+      \vfill
+      {\Large\DocumentType\par}
+      \vspace{1cm}
+      {\huge\bfseries\@title\par}
+      \vspace{1cm}
+      {\Large\@author\par}
+      \ifThesis
+        \vspace{1.5cm}
+        \iflanguage{polish}{Opiekun pracy}{Supervisor}\par
+        \Supervisor\par
+      \fi
+      \vfill
+      \DocumentPlace, \@date\par
+    \end{titlingpage}
+  \fi
+}
+\makeatother

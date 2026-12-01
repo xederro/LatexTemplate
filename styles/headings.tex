@@ -1,0 +1,19 @@
+% !TeX root = ../doc.tex
+\setsecnumdepth{subsection}
+\settocdepth{subsection}
+\chapterstyle{default}
+\renewcommand{\chapternumberline}[1]{#1.\quad}
+\renewcommand{\cftchapterdotsep}{\cftdotsep}
+\setlength{\cftbeforechapterskip}{0pt}
+\renewcommand{\abstractnamefont}{\normalfont\Large\bfseries}
+\renewcommand{\abstracttextfont}{\normalfont}
+\ifArticle
+  % Opcja article w memoir sama nie odłącza liczników od rozdziałów.
+  \counterwithout{section}{chapter}
+  \counterwithout{equation}{chapter}
+  \counterwithout{figure}{chapter}
+  \counterwithout{table}{chapter}
+  \ifIncludeCode
+    \AtBeginDocument{\counterwithout{lstlisting}{chapter}}
+  \fi
+\fi

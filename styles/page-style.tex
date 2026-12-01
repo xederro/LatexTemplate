@@ -1,0 +1,13 @@
+% !TeX root = ../doc.tex
+\addtopsmarks{headings}{\nouppercaseheads}{%
+  \createmark{chapter}{both}{shownumber}{}{.\space}%
+  \createmark{section}{right}{shownumber}{}{.\space}%
+}
+\copypagestyle{scientific}{headings}
+\makeoddhead{scientific}{}{}{\small\itshape\rightmark}
+\makeevenhead{scientific}{\small\itshape\leftmark}{}{}
+\makeheadrule{scientific}{\textwidth}{\normalrulethickness}
+\makeoddfoot{scientific}{\small\ShortTitle}{}{\small\thepage}
+\makeevenfoot{scientific}{\small\thepage}{}{\small\ShortTitle}
+% Strony otwierające rozdział mają widoczny numer strony.
+\aliaspagestyle{chapter}{plain}

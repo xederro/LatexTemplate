@@ -1,0 +1,10 @@
+% !TeX root = ../doc.tex
+\section*{Kod źródłowy}
+Listing~\ref{lst:mean} ilustruje zapis funkcji obliczającej średnią.
+To przykład techniczny, a~nie deklaracja przeprowadzenia analizy danych.
+\begin{lstlisting}[language=Python,caption={Średnia niepustego ciągu liczb},label={lst:mean}]
+def mean(values):
+    if not values:
+        raise ValueError("Pusty ciąg wartości")
+    return sum(values) / len(values)
+\end{lstlisting}

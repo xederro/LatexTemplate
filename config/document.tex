@@ -1,0 +1,39 @@
+% !TeX root = ../doc.tex
+% Wybierz profil: report (rozdziały), article (sekcje), thesis (dyplom).
+% W VS Code profil wybiera doc.tex; report to domyślny profil samego main.tex.
+% Można też podać profil z wiersza poleceń — zobacz README.md.
+\providecommand{\DocumentProfile}{report}
+\providecommand{\DocumentLanguage}{polish} % polish albo english
+\providecommand{\DocumentSides}{oneside}   % oneside albo twoside
+
+\newif\ifArticle
+\newif\ifThesis
+\def\ArticleProfile{article}
+\def\ThesisProfile{thesis}
+\def\ReportProfile{report}
+\ifx\DocumentProfile\ArticleProfile
+  \Articletrue
+\else\ifx\DocumentProfile\ThesisProfile
+  \Thesistrue
+\else\ifx\DocumentProfile\ReportProfile
+\else
+  \errmessage{Nieznany profil dokumentu: \DocumentProfile}
+\fi\fi\fi
+
+\PassOptionsToClass{a4paper,onecolumn,12pt,extrafontsizes}{memoir}
+\expandafter\PassOptionsToClass\expandafter{\DocumentSides}{memoir}
+\ifArticle\PassOptionsToClass{article}{memoir}\fi
+
+% Przełączniki niezależne od rodzaju dokumentu.
+\newif\ifIncludeAbstracts  \IncludeAbstractstrue
+\newif\ifIncludeContents  \IncludeContentstrue
+\newif\ifIncludeFigures   \IncludeFiguresfalse
+\newif\ifIncludeTables    \IncludeTablesfalse
+\newif\ifIncludeListings  \IncludeListingsfalse
+\newif\ifIncludeAcronyms  \IncludeAcronymsfalse
+\newif\ifIncludeAppendices\IncludeAppendicestrue
+\newif\ifIncludeCode      \IncludeCodetrue
+\ifArticle
+  \IncludeContentsfalse
+  \IncludeAppendicesfalse
+\fi

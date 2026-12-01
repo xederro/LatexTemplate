@@ -1,0 +1,19 @@
+% !TeX root = doc.tex
+\input{config/document}
+\documentclass{memoir}
+\input{styles/preamble}
+\input{config/metadata}
+
+\begin{document}
+\input{content/frontmatter}
+\input{content/body}
+\ifArticle
+  \printbibliography[heading=subbibintoc]
+\else
+  \printbibliography[heading=bibintoc]
+\fi
+\ifIncludeAppendices
+  \appendix
+  \input{content/appendices/example}
+\fi
+\end{document}

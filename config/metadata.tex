@@ -1,0 +1,18 @@
+% !TeX root = ../doc.tex
+% Dane dokumentu, wspólne dla strony tytułowej, stopek i metadanych PDF.
+\title{Tytuł pracy naukowej}
+\author{Imię Nazwisko}
+\date{\the\year}
+\newcommand{\ShortTitle}{Krótki tytuł}
+\newcommand{\DocumentType}{Raport naukowy}
+\ifArticle\renewcommand{\DocumentType}{Artykuł naukowy}\fi
+\ifThesis\renewcommand{\DocumentType}{Praca magisterska}\fi
+% Dla thesis można tu wpisać np. „Praca inżynierska” lub „Rozprawa doktorska”.
+\newcommand{\Institution}{Nazwa instytucji}
+\newcommand{\Department}{Nazwa wydziału lub zespołu}
+\newcommand{\FieldOfStudy}{Nazwa kierunku}
+\newcommand{\Specialization}{} % Puste pole nie pojawi się na stronie tytułowej.
+\newcommand{\Supervisor}{Tytuł, imię i nazwisko opiekuna}
+\newcommand{\DocumentPlace}{Miejscowość}
+\newcommand{\KeywordsPL}{słowo kluczowe, drugie słowo kluczowe}
+\newcommand{\KeywordsEN}{keyword, another keyword}

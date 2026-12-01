@@ -1,0 +1,94 @@
+{
+  "editor.wordWrap": "on",
+  "files.encoding": "utf8",
+  "latex-workshop.latex.autoBuild.run": "onSave",
+  "latex-workshop.latex.recipe.default": "MiKTeX Linux (pdfLaTeX + Biber)",
+  "latex-workshop.latex.build.enableMagicComments": true,
+  "latex-workshop.latex.outDir": "%DIR%/build",
+  "latex-workshop.latex.tools": [
+    {
+      "name": "pdflatex",
+      "command": "pdflatex",
+      "args": [
+        "-synctex=1",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-file-line-error",
+        "-recorder",
+        "-output-directory=%OUTDIR%",
+        "%DOC%"
+      ]
+    },
+    {
+      "name": "biber",
+      "command": "biber",
+      "args": [
+        "--input-directory=%OUTDIR%",
+        "--output-directory=%OUTDIR%",
+        "%DOCFILE%"
+      ]
+    },
+    {
+      "name": "latexmk",
+      "command": "latexmk",
+      "args": [
+        "-pdf",
+        "-cd",
+        "-outdir=%OUTDIR%",
+        "%DOC%"
+      ]
+    },
+    {
+      "name": "miktex-pdflatex-linux",
+      "command": "/opt/miktex/bin/miktex-pdftex",
+      "args": [
+        "-undump=pdflatex",
+        "-synctex=1",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-file-line-error",
+        "-recorder",
+        "-output-directory=%OUTDIR%",
+        "%DOC%"
+      ]
+    },
+    {
+      "name": "miktex-biber-linux",
+      "command": "/bin/sh",
+      "args": [
+        "-c",
+        "exec \"$HOME/.miktex/texmfs/install/executables/linux-x86_64/biber/biber\" \"$@\"",
+        "biber",
+        "--input-directory=%OUTDIR%",
+        "--output-directory=%OUTDIR%",
+        "%DOCFILE%"
+      ]
+    }
+  ],
+  "latex-workshop.latex.recipes": [
+    {
+      "name": "pdfLaTeX + Biber + pdfLaTeX x2",
+      "tools": [
+        "pdflatex",
+        "biber",
+        "pdflatex",
+        "pdflatex"
+      ]
+    },
+    {
+      "name": "latexmk (pdfLaTeX + Biber)",
+      "tools": [
+        "latexmk"
+      ]
+    },
+    {
+      "name": "MiKTeX Linux (pdfLaTeX + Biber)",
+      "tools": [
+        "miktex-pdflatex-linux",
+        "miktex-biber-linux",
+        "miktex-pdflatex-linux",
+        "miktex-pdflatex-linux"
+      ]
+    }
+  ]
+}

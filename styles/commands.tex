@@ -1,0 +1,13 @@
+% !TeX root = ../doc.tex
+% Makra z oryginalnego szablonu, niezależne od tematu pracy.
+\newcommand{\eng}[1]{(ang.~\emph{#1})}
+\newcommand{\captionsource}[2]{%
+  \caption[#1]{#1\par\small\emph{\iflanguage{polish}{Źródło}{Source}:} #2}%
+}
+% Widoczny znacznik brakującej treści — usunąć przed oddaniem dokumentu.
+\newcommand{\todo}[1]{\textbf{[TODO: #1]}}
+\newcommand{\documentkeywords}{%
+  \par\noindent\iflanguage{polish}
+    {\textbf{Słowa kluczowe:} \KeywordsPL}
+    {\textbf{Keywords:} \KeywordsEN}\par
+}

@@ -1,0 +1,11 @@
+% !TeX root = ../doc.tex
+% hyperref wczytujemy po biblatex i większości pakietów.
+\usepackage[unicode,bookmarks,breaklinks,hidelinks]{hyperref}
+\makeatletter
+\AtBeginDocument{%
+  \hypersetup{pdftitle={\@title},pdfauthor={\@author},
+    pdfsubject={\DocumentType},
+    pdfkeywords={\iflanguage{polish}{\KeywordsPL}{\KeywordsEN}}}%
+}
+\makeatother
+\def\UrlBreaks{\do\/\do-\do_}
