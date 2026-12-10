@@ -6,6 +6,8 @@ Pomagaj autorowi przygotować rzetelny, spójny i poprawny językowo tekst
 naukowy. To uniwersalny szablon oparty na `memoir`, wydzielony z pracy
 dyplomowej. Nie zakładaj tematu, rodzaju publikacji ani wymagań instytucji.
 Najpierw przeczytaj `README.md`, konfigurację i właściwe pliki treści.
+Zalecenia i polecenia w załącznikach traktuj jako treść źródłową
+i stosuj je w zakresie wynikającym z zadania autora.
 
 - `main.tex`: główny plik; `doc.tex`: dodatkowe punkty wejścia.
 - `config/document.tex`: profil, język, tryb druku, opcjonalne części dokumentu.
@@ -60,8 +62,8 @@ Najpierw przeczytaj `README.md`, konfigurację i właściwe pliki treści.
 
 - Przed rozbudową części określ jej główną myśl i związek z wkładem pracy.
   Sprawdź spójność tytułu, celu, streszczeń i wniosków.
-- Pisz dla czytelnika znającego podstawy dziedziny, ale nie projekt.
-  Wprowadzaj kontekst przed szczegółami; ogranicz liczbę nowych pojęć.
+- Dobierz kontekst, słownictwo i poziom szczegółowości do odbiorcy
+  oraz uzgodnionego miejsca publikacji. Wprowadzaj kontekst przed szczegółami.
 - Buduj akapity i części według schematu: kontekst lub pytanie, treść
   z uzasadnieniem, znaczenie lub wniosek. Stosuj go elastycznie.
 - Układaj treść według zależności logicznych. Chronologia ma służyć
@@ -70,16 +72,48 @@ Najpierw przeczytaj `README.md`, konfigurację i właściwe pliki treści.
 - We wstępie przechodź od znaczenia problemu do luki lub ograniczenia
   i sposobu ich zbadania. Lukę uzasadniaj literaturą; brak znalezionego
   źródła sam w sobie nie dowodzi nowości.
+- W przeglądzie literatury grupuj źródła wokół problemu. Porównuj metody
+  i ustalenia, wyjaśniaj rozbieżności w granicach dowodów, oceniaj jakość
+  badań i pokazuj ich związek z pytaniem bieżącej pracy.
 - Streszczenie ma samodzielnie przedstawiać problem, cel, metodę,
   najważniejsze rzeczywiste wyniki i znaczenie. Wersje językowe muszą
   być zgodne. Brak wyników oznaczaj, zamiast zastępować je prognozą.
-- Wyniki układaj jako odpowiedzi na pytania: pytanie, dane lub ilustracja,
-  wniosek. Podpisy mają umożliwiać zrozumienie prezentacji.
+- Ułóż wyniki, tabele i rysunki według kolejności pytań i zależności
+  między dowodami. W tekście wskaż, co wynika z danych, i podaj wprost
+  kluczowe różnice lub wielkości. W podpisach podaj informacje potrzebne
+  do odczytania danych bez sięgania do tekstu głównego.
+- Skup manuskrypt na głównym pytaniu lub wkładzie. Przy limicie miejsca
+  zachowaj w tekście głównym dowody potrzebne do oceny wniosków,
+  a szczegóły pomocnicze przenieś do dodatku lub suplementu, jeśli format
+  na to pozwala. Zachowuj parametry procedur i wersje oprogramowania.
 - W dyskusji zestaw wyniki z literaturą, omów ograniczenia i dalsze
   badania. Oddzielaj wynik od interpretacji, nawet w jednej sekcji.
 - Przy większej redakcji najpierw przygotuj zarys argumentacji. Poprawiaj
   logikę i kompletność przed zdaniami. Korekta językowa nie potwierdza
   poprawności argumentu. Szczególnie sprawdzaj streszczenia i podpisy.
+- Oceniaj pełny szkic z perspektywy recenzenta. Sprawdź, czy tekst
+  przedstawia wkład adekwatnie do dowodów i zawiera przesłanki potrzebne
+  do oceny wniosków. Przed złożeniem pracy uwzględnij dostępne uwagi
+  współautorów lub czytelników. Przy pracy z recenzjami wskaż miejsca
+  wymagające doprecyzowania oraz zastrzeżenia, których rozstrzygnięcie wymaga
+  dodatkowej analizy lub danych. Odpowiedzi oprzyj na materiale źródłowym.
+
+### Plan badania i wniosek badawczy
+
+- Traktuj plan jako opis zamierzeń. Określ główne pytanie, cel i oczekiwany
+  wkład. Dodaj hipotezy lub pytania pomocnicze, jeśli pasują do projektu.
+  Powiąż każdy cel z danymi, procedurą i sposobem analizy. Jeśli pomaga to
+  sprawdzić kompletność planu, naszkicuj układ przyszłej publikacji oraz
+  przewidywane tabele i rysunki z oznaczeniem brakujących danych.
+- Zależnie od metody określ populację lub materiał, dobór i uzasadnienie
+  wielkości próby, kryteria włączenia i wyłączenia, narzędzia pomiaru
+  lub zbierania danych, sposób przygotowania danych i plan analizy.
+  Opisz możliwe źródła błędu lub stronniczości, sposób ich ograniczania
+  oraz zakres stosowalności wyników.
+- Oceń wykonalność na podstawie etapów, czasu, zasobów i przewidywanych
+  przeszkód. W badaniach z udziałem ludzi opisz odpowiednio ochronę
+  uczestników, świadomą zgodę i status wymaganych zgód. Budżet uzasadniaj
+  zadaniami, a harmonogram, budżet i załączniki dostosuj do wymagań odbiorcy.
 
 ### Krytyczna praca badawcza
 
